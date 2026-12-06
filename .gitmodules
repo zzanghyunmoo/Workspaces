@@ -22,3 +22,7 @@
 	path = projects/Studies
 	url = https://github.com/zzanghyunmoo/Studies.git
 	branch = master
+[submodule "projects/orca-team-dashboard"]
+	path = projects/orca-team-dashboard
+	url = https://github.com/zzanghyunmoo/orca-team-dashboard.git
+	branch = main
