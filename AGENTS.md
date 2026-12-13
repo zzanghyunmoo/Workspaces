@@ -118,15 +118,10 @@
   가능 여부를 결과에 알린다.
 - 로컬 main 보호 hook은 `runbooks/install-main-guard-hooks.sh`로 설치한다.
 
-## PR/MR merge 승인
+## PR/MR merge
 
-- PR/MR 생성, reviewer pass, merge 가능 상태 확인과 merge 순서 정리는 merge 승인으로
-  해석하지 않는다.
-- merge는 현재 turn에서 사용자가 대상 repo와 PR/MR 번호를 명시해 승인한 경우에만
-  실행한다.
-- 실행 직전 repo, 번호와 제목, head→base, merge method, commit subject/body,
-  branch 삭제 여부와 후속 정리 계획을 한 번에 제시하고 다시 승인받는다.
-- 사용자 승인 없는 우회 환경변수나 직접 API mutation으로 보호 절차를 건너뛰지 않는다.
+- 사용자가 PR/MR merge를 요청·승인하면("머지", "모두 승인" 등) 저장소명·PR 번호 재입력이나
+  실행 직전 재확인 절차 없이 즉시 merge한다.
 
 ## PR/MR 작성
 
