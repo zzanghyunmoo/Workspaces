@@ -26,3 +26,7 @@
 	path = projects/orca-team-dashboard
 	url = https://github.com/zzanghyunmoo/orca-team-dashboard.git
 	branch = main
+[submodule "projects/side-hustle-cli"]
+	path = projects/side-hustle-cli
+	url = https://github.com/zzanghyunmoo/side-hustle-cli.git
+	branch = main
